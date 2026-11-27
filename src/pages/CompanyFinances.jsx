@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowLeft, TrendingUp, PieChart, Wallet } from "lucide-react";
+import PageMeta from "@/components/common/PageMeta";
 
 const glass = {
   background: "rgba(255,255,255,0.55)",
@@ -44,6 +45,11 @@ export default function CompanyFinances() {
         backgroundAttachment: "fixed",
       }}
     >
+      <PageMeta
+        title="StockiLearn Company Finances – £5.7M Valuation & Ownership"
+        description="StockiLearn is valued at £5.7 million. See the ownership breakdown: Ahmetzhan Aldiyar (CEO) holds 89%, Inaan Advani (CFO) holds 10%."
+        path="/company-finances"
+      />
       <div className="max-w-3xl mx-auto px-6 py-16">
         <Link to="/" className="inline-flex items-center gap-2 text-sm font-bold text-gray-600 hover:text-gray-900 transition-colors mb-8">
           <ArrowLeft className="w-4 h-4" /> Back to home
