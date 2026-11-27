@@ -77,6 +77,15 @@ export default function Founders() {
             </motion.div>
           ))}
         </div>
+
+        <div className="mt-10 text-center">
+          <Link
+            to="/company-finances"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl font-black text-white bg-[#58CC02] border-2 border-white/60 shadow-[0_4px_0_rgba(0,0,0,0.15)] hover:translate-y-[2px] hover:shadow-[0_2px_0_rgba(0,0,0,0.15)] transition-all"
+          >
+            View company finances
+          </Link>
+        </div>
       </div>
     </div>
   );

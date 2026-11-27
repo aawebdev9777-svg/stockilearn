@@ -24,6 +24,7 @@ export default function Landing() {
           <div className="flex items-center gap-2">
             <Link to="/about" className="text-sm font-bold text-[#1B1B1B]/70 hover:text-[#1B1B1B] transition-colors px-3 py-2 rounded-xl hover:bg-gray-100 hidden sm:block">About</Link>
             <Link to="/founders" className="text-sm font-bold text-[#1B1B1B]/70 hover:text-[#1B1B1B] transition-colors px-3 py-2 rounded-xl hover:bg-gray-100 hidden sm:block">Founders</Link>
+            <Link to="/company-finances" className="text-sm font-bold text-[#1B1B1B]/70 hover:text-[#1B1B1B] transition-colors px-3 py-2 rounded-xl hover:bg-gray-100 hidden sm:block">Finances</Link>
             <Link to="/contact" className="text-sm font-bold text-[#1B1B1B]/70 hover:text-[#1B1B1B] transition-colors px-3 py-2 rounded-xl hover:bg-gray-100 hidden sm:block">Contact</Link>
             <Link to="/login" className="text-sm font-bold text-[#1B1B1B]/80 hover:text-[#1B1B1B] transition-colors px-4 py-2 rounded-xl hover:bg-gray-100">Sign In</Link>
             <Link
