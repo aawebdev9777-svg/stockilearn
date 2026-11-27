@@ -29,6 +29,7 @@ import About from '@/pages/About';
 import Contact from '@/pages/Contact';
 import Claude from '@/pages/Claude';
 import Founders from '@/pages/Founders';
+import CompanyFinances from '@/pages/CompanyFinances';
 import Privacy from '@/pages/Privacy';
 import GameLogicPdf from '@/pages/GameLogicPdf';
 import Ambassador from '@/pages/Ambassador';
@@ -73,6 +74,7 @@ const AuthenticatedApp = () => {
         <Route path="/contact" element={<Contact />} />
         <Route path="/claude" element={<Claude />} />
         <Route path="/founders" element={<Founders />} />
+        <Route path="/company-finances" element={<CompanyFinances />} />
         <Route path="/pdf" element={<GameLogicPdf />} />
         <Route element={<AppLayout />}>
           <Route path="/home" element={<Home />} />
@@ -110,6 +112,7 @@ const AuthenticatedApp = () => {
         <Route path="/privacy" element={<Privacy />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/founders" element={<Founders />} />
+          <Route path="/company-finances" element={<CompanyFinances />} />
         <Route path="/pdf" element={<GameLogicPdf />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
@@ -127,6 +130,7 @@ const AuthenticatedApp = () => {
       <Route path="/contact" element={<Contact />} />
       <Route path="/claude" element={<Claude />} />
       <Route path="/founders" element={<Founders />} />
+      <Route path="/company-finances" element={<CompanyFinances />} />
         <Route path="/pdf" element={<GameLogicPdf />} />
       <Route path="/present" element={<Present />} />
       <Route path="/upgrade" element={<Upgrade />} />

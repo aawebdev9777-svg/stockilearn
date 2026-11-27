@@ -345,6 +345,7 @@ export default function Landing() {
           <div className="flex items-center gap-4 text-xs text-[#1B1B1B]/40 font-bold">
             <Link to="/about" className="hover:text-[#1B1B1B] transition-colors">About</Link>
             <Link to="/founders" className="hover:text-[#1B1B1B] transition-colors">Founders</Link>
+            <Link to="/company-finances" className="hover:text-[#1B1B1B] transition-colors">Finances</Link>
             <Link to="/contact" className="hover:text-[#1B1B1B] transition-colors">Contact</Link>
             <Link to="/privacy" className="hover:text-[#1B1B1B] transition-colors">Privacy</Link>
             <Link to="/login" className="hover:text-[#1B1B1B] transition-colors">Sign In</Link>
